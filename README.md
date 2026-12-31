@@ -1,9 +1,9 @@
 # Oi, eu sou o Kaio 👋
 
-### Analista de Dados · a caminho da Engenharia de Dados
+### Analista de Dados em transição de carreira para Engenharia de Dados
 
 Trabalho com dados do começo ao fim: buscar na fonte, organizar, analisar e mostrar de um jeito que todo mundo entende.
-Uso **Python** e **SQL** no dia a dia e estou estudando para ser **engenheiro de dados**.
+Uso **Python** e **SQL** no dia a dia, e meu próximo passo é a **Engenharia de Dados**.
 
 🎓 Graduação em **Ciências e Tecnologia** e pós-graduação em **TI**<br>
 📍 Natal, RN
